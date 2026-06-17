@@ -1,0 +1,162 @@
+---
+sidebar_position: 1
+title: "Introduction & Roadmap"
+---
+
+# Go Backend Engineering Curriculum 🚀
+
+Welcome to the **Go Backend Developer Curriculum & Evaluation Portal**. This program is designed to guide you from core Go concepts to building production-grade, secure, and highly concurrent backend systems.
+
+The syllabus is structured around idiomatic patterns, referencing **Jon Bodner's *"Learning Go" (2nd Edition, 2024)*** and modern Go design standards (Go 1.22+).
+
+---
+
+## 🗺️ Interactive Developer Roadmap
+
+Follow this step-by-step path to master Go backend engineering. Each phase corresponds to a learning module and evaluation checklist.
+
+<div className="roadmap-timeline">
+
+  {/* Node 1 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 1: Go Modules & Dependency Setup</h3>
+      <p>Learn package structure, initialized modules, third-party code, lockfiles, and modern dependency tracking.</p>
+      <ul>
+        <li>Core commands: <code>go mod init</code>, <code>go mod tidy</code>, <code>go mod vendor</code></li>
+        <li>Vulnerability scanning with <code>govulncheck</code></li>
+        <li>Chapter 1, 10, & 11 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 1 (3 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 2 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 2: Predeclared & Composite Types</h3>
+      <p>Dive deep into Go's memory-efficient composite types, pointers, struct composition, methods, and implicit interfaces.</p>
+      <ul>
+        <li>Slices internals (len, cap, make, slicing slices, copies)</li>
+        <li>Maps (comma ok idiom, maps as sets) and Structs (anonymous, conversion)</li>
+        <li>Pointers vs value receivers, embedding composition, type assertions</li>
+        <li>Chapter 2, 3, 5, 6, & 7 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 2 (10 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 3 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 3: Generics (Type Parameters)</h3>
+      <p>Reduce boilerplates while keeping type safety. Write reusable abstract data structures and functions.</p>
+      <ul>
+        <li>Generic functions, type terms, operators, and constraints</li>
+        <li>The <code>comparable</code> constraint and type inference</li>
+        <li>Chapter 8 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 3 (4 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 4 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 4: Idiomatic Error Handling</h3>
+      <p>Master Go's robust "errors are values" approach. Learn error wrapping, sentinel validation, and crash recovery.</p>
+      <ul>
+        <li>Sentinel errors, custom error types, wrapping with <code>%w</code></li>
+        <li><code>errors.Is</code> and <code>errors.As</code></li>
+        <li>Panics, recovers, and stack trace extractions</li>
+        <li>Chapter 9 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 4 (4 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 5 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 5: Concurrency & Channel Pipelines</h3>
+      <p>Write safe, high-throughput systems using Go's CSP (Communicating Sequential Processes) concurrency features.</p>
+      <ul>
+        <li>Goroutines, buffered vs unbuffered channels, select statement</li>
+        <li>Context propagation (timeouts, deadlines, and cancellations)</li>
+        <li>WaitGroups, Mutexes, and Data Race Detector (<code>go test -race</code>)</li>
+        <li>Chapter 12 & 14 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 5 (12 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 6 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 6: Standard Library Web (HTTP & slog)</h3>
+      <p>Build RESTful web services natively. Learn Go 1.22+ routing enhancements and production structured logging.</p>
+      <ul>
+        <li>HTTP Method matching & Path wildcards in <code>http.ServeMux</code></li>
+        <li>JSON encoding/decoding, stream parsers, custom Marshalers</li>
+        <li>Structured logging using standard <code>log/slog</code></li>
+        <li>Chapter 13 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 6 (8 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 7 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 7: Relational Database Persistence</h3>
+      <p>Integrate relational databases safely without ORMs. Optimize connections, utilize transactions, and manage schema versions.</p>
+      <ul>
+        <li>Connecting to PostgreSQL using the <code>pgx</code> driver and <code>database/sql</code></li>
+        <li>Connection pool optimization (SetMaxOpenConns, SetMaxIdleConns)</li>
+        <li>Database transactions (ACID guarantees, rollback defers)</li>
+        <li>Versioned migrations with <code>golang-migrate</code></li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 7 (10 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 8 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 8: Software Testing & Fuzzing</h3>
+      <p>Ensure reliability using Go's built-in testing framework. Master unit tests, table-driven tests, handlers testing, and security fuzzing.</p>
+      <ul>
+        <li>Table-driven tests, <code>go-cmp</code>, and coverage reports</li>
+        <li>HTTP server mocking using <code>net/http/httptest</code></li>
+        <li>Built-in Go fuzzing and micro-benchmarking</li>
+        <li>Chapter 15 references</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 8 (8 Hours)</span>
+    </div>
+  </div>
+
+  {/* Node 9 */}
+  <div className="roadmap-node">
+    <div className="roadmap-node-dot"></div>
+    <div className="roadmap-card">
+      <h3>Phase 9: Gin Web Framework & Capstone</h3>
+      <p>Upgrade your routing to Gin for full-scale development. Learn route groupings, payload binding/validation, custom middleware, and structure directories.</p>
+      <ul>
+        <li>Request binding with <code>c.ShouldBindJSON</code> and validator tags</li>
+        <li>Custom middleware chain execution (<code>c.Next()</code>, <code>c.Abort()</code>)</li>
+        <li>Standard backend project layouts (cmd/internal/pkg)</li>
+        <li>Capstone bookstore project implementation</li>
+      </ul>
+      <span className="badge badge--success" style={{backgroundColor: '#007d9c', color: 'white'}}>Module 9 (12 Hours)</span>
+    </div>
+  </div>
+
+</div>
